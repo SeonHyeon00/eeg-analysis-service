@@ -1,4 +1,4 @@
-#🧠 EEG Emotion Analysis Service (FastAPI)
+# 🧠 EEG Emotion Analysis Service (FastAPI)
 
 EEG 신호를 기반으로 Positive와 Active 감정 지표를 산출하는 REST API입니다.
 인간 EEG로 사전학습된 Patched Brain Transformer (PBT) 모델을 반려견 EEG에 미세 조정(fine-tuning)하여, 감정 상태를 정량적으로 추정할 수 있도록 구현했습니다.
